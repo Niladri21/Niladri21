@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+<title id="title">NILADRI.DEV — Cybersecurity and software engineering</title>
+<desc id="desc">A dark charcoal and burgundy cybersecurity banner with neon lime accents, terminal motifs, circuit traces, and the NIL-001 identifier.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#100D10"/><stop offset=".55" stop-color="#1B1017"/><stop offset="1" stop-color="#08090B"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#8D2348" stop-opacity=".42"/><stop offset="1" stop-color="#8D2348" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#B66B83" stroke-opacity=".09" stroke-width="1"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="42"/></filter>
+</defs>
+<rect width="1600" height="520" fill="url(#bg)"/>
+<rect width="1600" height="520" fill="url(#grid)"/>
+<ellipse cx="1190" cy="210" rx="420" ry="290" fill="url(#glow)" filter="url(#blur)"/>
+<g fill="none" stroke="#B44A6C" stroke-opacity=".38" stroke-width="2">
+  <path d="M930 0V80H1080V145H1190"/><path d="M1050 520V420H1190V350H1320V280H1600"/>
+  <path d="M1300 0V72H1390V130H1600"/><path d="M980 520V470H1120V430H1240"/>
+  <path d="M1450 210H1510V160H1600"/><path d="M1120 20V60H1180V105"/>
+</g>
+<g fill="#C6FF55">
+  <circle cx="1190" cy="145" r="4"/><circle cx="1320" cy="280" r="4"/><circle cx="1390" cy="130" r="4"/><circle cx="1240" cy="430" r="4"/>
+</g>
+<g transform="translate(1050 112)">
+  <rect width="420" height="250" rx="16" fill="#100D10" stroke="#7E344D" stroke-width="2"/>
+  <path d="M0 48H420" stroke="#7E344D" stroke-opacity=".8"/>
+  <circle cx="24" cy="24" r="5" fill="#C66A80"/><circle cx="44" cy="24" r="5" fill="#C6FF55" opacity=".8"/><circle cx="64" cy="24" r="5" fill="#7C6A73"/>
+  <text x="90" y="29" fill="#A998A0" font-family="monospace" font-size="12">SECURE SHELL / NIL-001</text>
+  <text x="28" y="91" fill="#C6FF55" font-family="monospace" font-size="17">$ whoami</text>
+  <text x="28" y="122" fill="#F0E8EB" font-family="monospace" font-size="16">builder • learner • problem solver</text>
+  <text x="28" y="163" fill="#C6FF55" font-family="monospace" font-size="17">$ focus --area security</text>
+  <text x="28" y="194" fill="#C9B6BE" font-family="monospace" font-size="15">privacy / application security / engineering</text>
+  <rect x="28" y="216" width="9" height="17" fill="#C6FF55"/>
+</g>
+<g transform="translate(92 104)">
+  <text x="0" y="0" fill="#C6FF55" font-family="monospace" font-size="15" letter-spacing="5">DIGITAL IDENTITY / 001</text>
+  <text x="0" y="104" fill="#F5ECEF" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" letter-spacing="-2">NILADRI<tspan fill="#C6FF55">.DEV</tspan></text>
+  <rect x="0" y="132" width="74" height="4" rx="2" fill="#C6FF55"/>
+  <text x="0" y="190" fill="#E5D8DD" font-family="Arial, Helvetica, sans-serif" font-size="27">Engineering with a security-first mindset.</text>
+  <text x="0" y="238" fill="#B59FA8" font-family="monospace" font-size="16" letter-spacing="2">CYBERSECURITY  //  SOFTWARE  //  PRIVACY</text>
+</g>
+<text x="1500" y="480" text-anchor="end" fill="#8E737E" font-family="monospace" font-size="13" letter-spacing="3">BUILD • BREAK • LEARN • SECURE</text>
+</svg>
