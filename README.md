@@ -1,10 +1,132 @@
-- 👋 Hi, I’m @Niladri21
-- 👀 I’m interested in ... Cyber Security and Data Engineering
-- 🌱 I’m currently learning ... C/C++
-- 💞️ I’m looking to collaborate on ... App development
-- 📫 How to reach me ... Just Mail me on niladric006@gmail.com
+<div align="center">
 
-<!---
-Niladri21/Niladri21 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<img src="assets/profile-banner.svg" alt="NILADRI.DEV — Engineering with a security-first mindset" width="100%" />
+
+### Software Engineering Student · Cybersecurity Enthusiast · Builder
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-NILADRI.DEV-C6FF55?style=for-the-badge&logo=firefox&logoColor=111111)](https://niladri.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8D294B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niladri-choudhury-633645374/)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-171316?style=for-the-badge&logo=gmail&logoColor=C6FF55)](mailto:niladric006@gmail.com)
+
+</div>
+
+---
+
+## $ whoami
+
+Hey! I'm **Niladri Choudhury**, a B.Tech student at **JIS College of Engineering** who enjoys building useful software and understanding how to make it safer.
+
+I'm especially interested in the intersection of **cybersecurity, application development, and digital privacy**. I like learning by building: turning ideas into working projects, exploring how systems behave, and improving them one iteration at a time.
+
+- 🔐 Exploring cybersecurity, privacy engineering, and secure application design.
+- 💻 Building with Python, C/C++, JavaScript, React, and modern web technologies.
+- 🧪 Learning through hands-on projects, experimentation, and problem-solving.
+- 🤝 Open to collaborating on meaningful software and security-focused projects.
+
+> **Current mindset:** Build thoughtfully. Understand the risks. Make the internet a little safer.
+
+## $ ./featured-projects
+
+A few projects that represent what I've been working on:
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔎 [PrivacyLens](https://github.com/Niladri21/PrivacyLens)
+
+**Personal Privacy Command Center**
+
+A privacy-first self-assessment platform that helps people understand their digital exposure through transparent scoring, practical recommendations, and an AI-assisted privacy companion.
+
+React · Vite · Tailwind CSS · Cloudflare Workers · Gemini
+
+[Live demo ↗](https://niladri21.github.io/PrivacyLens/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌱 [GreenOps](https://github.com/Niladri21/GreenOps)
+
+**Cloud & Infrastructure Sustainability**
+
+An infrastructure monitoring and sustainability project focused on collecting system telemetry and using operational insights to support more efficient resource usage.
+
+Python · Pandas · Monitoring · Telemetry · ML
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ [Focul](https://github.com/Niladri21/Focul)
+
+**Productivity & Routine Tracking**
+
+A project exploring routine management and time tracking, with a focus on helping users organise their work.
+
+Firebase · Web Development
+
+</td>
+<td width="50%" valign="top">
+
+### 🛠️ [Udyog Sathi](https://github.com/Niladri21/UdyogSathi)
+
+**B2B Informal Hiring Concept**
+
+A hackathon project exploring a platform to connect businesses with informal workers and simplify hiring workflows.
+
+Product Thinking · Web Development · Hackathon
+
+</td>
+</tr>
+</table>
+
+## $ tech --stack
+
+**Languages & development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,react,vite,tailwind,firebase,supabase,git,github,vscode&theme=dark&perline=7" alt="Technology icons" />
+</p>
+
+**Areas I'm exploring**
+
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Exploring-8D294B?style=flat-square)
+![Privacy Engineering](https://img.shields.io/badge/Privacy_Engineering-Learning-C6FF55?style=flat-square&labelColor=171316)
+![Application Security](https://img.shields.io/badge/Application_Security-Interested-8D294B?style=flat-square)
+![Networking](https://img.shields.io/badge/Networking-Building_Foundations-171316?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-Learning-8D294B?style=flat-square)
+
+## $ git --activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Niladri21&show_icons=true&hide_border=true&bg_color=100D10&title_color=C6FF55&icon_color=C06A86&text_color=E8DDE2&ring_color=C6FF55&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niladri21&layout=compact&hide_border=true&bg_color=100D10&title_color=C6FF55&text_color=E8DDE2" alt="Most used languages" />
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Niladri21&hide_border=true&background=100D10&ring=C6FF55&fire=C06A86&currStreakLabel=C6FF55&sideLabels=E8DDE2&currStreakNum=E8DDE2&sideNums=E8DDE2&dates=9B8991" alt="GitHub contribution streak" />
+
+</div>
+
+## $ outside_the_terminal
+
+- 🏆 **3rd Place — JIS IdeaJam 2026**
+- 🎓 **B.Tech, Computer Science & Engineering** — JIS College of Engineering
+- 📷 Interests beyond code: photography and cricket.
+
+## $ connect --with niladri
+
+Have an interesting idea, a project to build, or something security-related to discuss? Feel free to reach out.
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Explore_my_portfolio-niladri.dev-C6FF55?style=for-the-badge&labelColor=171316)](https://niladri.dev)
+
+[LinkedIn](https://www.linkedin.com/in/niladri-choudhury-633645374/) · [Email](mailto:niladric006@gmail.com) · [GitHub](https://github.com/Niladri21)
+
+<sub>STATUS: LEARNING · BUILDING · ITERATING</sub>
+
+</div>
+
+<!-- Profile README for github.com/Niladri21. Theme: charcoal / burgundy / neon lime. -->
