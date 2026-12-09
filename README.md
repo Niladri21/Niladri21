@@ -134,7 +134,7 @@ Have an interesting idea, a project to build, or something security-related to d
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Explore_my_portfolio-niladri-dev-gamma.vercel.app-C6FF55?style=for-the-badge&labelColor=171316)](https://niladri-dev-gamma.vercel.app/)
+[![Visit my portfolio](https://img.shields.io/badge/Portfolio-Visit%20site-C6FF55?style=for-the-badge&labelColor=171316)](https://niladri-dev-gamma.vercel.app/)
 
 [LinkedIn](https://www.linkedin.com/in/niladri-choudhury-633645374/) · [Email](mailto:niladric006@gmail.com) · [GitHub](https://github.com/Niladri21)
 
