@@ -115,14 +115,11 @@ Product Thinking · Web Development · Hackathon
 
 ## $ git --activity
 
-<div align="center">
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=Niladri21&show_icons=true&hide_border=true&bg_color=100D10&title_color=C6FF55&icon_color=C06A86&text_color=E8DDE2&ring_color=C6FF55&include_all_commits=true)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Niladri21&show_icons=true&hide_border=true&bg_color=100D10&title_color=C6FF55&icon_color=C06A86&text_color=E8DDE2&ring_color=C6FF55&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niladri21&layout=compact&hide_border=true&bg_color=100D10&title_color=C6FF55&text_color=E8DDE2" alt="Most used languages" />
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Niladri21&layout=compact&hide_border=true&bg_color=100D10&title_color=C6FF55&text_color=E8DDE2)
 
 <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Niladri21&hide_border=true&background=100D10&ring=C6FF55&fire=C06A86&currStreakLabel=C6FF55&sideLabels=E8DDE2&currStreakNum=E8DDE2&sideNums=E8DDE2&dates=9B8991" alt="GitHub contribution streak" />
-
-</div>
 
 ## $ outside_the_terminal
 
