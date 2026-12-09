@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
-<title id="title">NILADRI.DEV — Cybersecurity and software engineering</title>
+<title id="title">NILADRI — Cybersecurity and software engineering</title>
 <desc id="desc">A dark charcoal and burgundy cybersecurity banner with neon lime accents, terminal motifs, circuit traces, and the NIL-001 identifier.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#100D10"/><stop offset=".55" stop-color="#1B1017"/><stop offset="1" stop-color="#08090B"/></linearGradient>
@@ -31,7 +31,7 @@
 </g>
 <g transform="translate(92 104)">
   <text x="0" y="0" fill="#C6FF55" font-family="monospace" font-size="15" letter-spacing="5">DIGITAL IDENTITY / 001</text>
-  <text x="0" y="104" fill="#F5ECEF" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" letter-spacing="-2">NILADRI<tspan fill="#C6FF55">.DEV</tspan></text>
+  <text x="0" y="104" fill="#F5ECEF" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" letter-spacing="-2">NILADRI</text>
   <rect x="0" y="132" width="74" height="4" rx="2" fill="#C6FF55"/>
   <text x="0" y="190" fill="#E5D8DD" font-family="Arial, Helvetica, sans-serif" font-size="27">Engineering with a security-first mindset.</text>
   <text x="0" y="238" fill="#B59FA8" font-family="monospace" font-size="16" letter-spacing="2">CYBERSECURITY  //  SOFTWARE  //  PRIVACY</text>
