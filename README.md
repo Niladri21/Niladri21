@@ -86,9 +86,24 @@ Product Thinking · Web Development · Hackathon
 
 **Languages & development**
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,react,vite,tailwind,firebase,supabase,git,github,vscode&theme=dark&perline=7" alt="Technology icons" />
-</p>
+<div align="center">
+
+<a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" height="48" /></a>
+<a href="https://en.cppreference.com/w/" title="C++"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++" height="48" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" height="48" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" height="48" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" height="48" /></a>
+<a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" height="48" /></a>
+<a href="https://vite.dev/" title="Vite"><img src="https://skillicons.dev/icons?i=vite&theme=dark" alt="Vite" height="48" /></a>
+<a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" height="48" /></a>
+<a href="https://firebase.google.com/" title="Firebase"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Firebase" height="48" /></a>
+<a href="https://supabase.com/" title="Supabase"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" alt="Supabase" height="48" /></a>
+<a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" height="48" /></a>
+<a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" height="48" /></a>
+<a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" height="48" /></a>
+<a href="https://www.linux.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" height="48" /></a>
+
+</div>
 
 **Areas I'm exploring**
 
