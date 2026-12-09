@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="NILADRI.DEV — Engineering with a security-first mindset" width="100%" />
+<img src="assets/profile-banner.svg" alt="NILADRI — Engineering with a security-first mindset" width="100%" />
 
 ### Software Engineering Student · Cybersecurity Enthusiast · Builder
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-NILADRI.DEV-C6FF55?style=for-the-badge&logo=firefox&logoColor=111111)](https://niladri.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-NILADRI-C6FF55?style=for-the-badge&logo=firefox&logoColor=111111)](https://niladri-dev-gamma.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8D294B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niladri-choudhury-633645374/)
 [![Email](https://img.shields.io/badge/Email-Say_Hello-171316?style=for-the-badge&logo=gmail&logoColor=C6FF55)](mailto:niladric006@gmail.com)
 
@@ -134,7 +134,7 @@ Have an interesting idea, a project to build, or something security-related to d
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Explore_my_portfolio-niladri.dev-C6FF55?style=for-the-badge&labelColor=171316)](https://niladri.dev)
+[![Portfolio](https://img.shields.io/badge/Explore_my_portfolio-niladri-dev-gamma.vercel.app-C6FF55?style=for-the-badge&labelColor=171316)](https://niladri-dev-gamma.vercel.app/)
 
 [LinkedIn](https://www.linkedin.com/in/niladri-choudhury-633645374/) · [Email](mailto:niladric006@gmail.com) · [GitHub](https://github.com/Niladri21)
 
